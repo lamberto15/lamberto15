@@ -37,7 +37,7 @@ I build scalable backends and AI-powered products. I let AI write the repetitive
 | **Web** | Next.js, React, Tailwind CSS |
 | **Mobile** | React Native, Flutter, Dart, Firebase |
 | **Data** | PostgreSQL, MongoDB, Redis |
-| **Cloud & DevOps** | AWS, Google Cloud, Docker, CI/CD with GitHub Actions |
+| **Cloud & DevOps** | AWS (EC2, S3, RDS, Lambda), Google Cloud, Docker and Docker Compose, Kubernetes, Nginx, CI/CD with GitHub Actions |
 | **Also** | WebRTC & FreeSWITCH (VoIP), blockchain, RPA (UiPath) |
 
 <div align="center">
@@ -92,11 +92,11 @@ AI now writes most of the repetitive code: boilerplate, CRUD endpoints, DTOs, te
 
 **Microservice-Ready Backend Platform**<br>
 NestJS · PostgreSQL · Redis · Docker<br>
-Designed a modular backend that can split cleanly into microservices. It runs in Docker containers and scales horizontally, with Redis caching and consistent API contracts.
+Designed a modular backend that can split cleanly into microservices. It runs in Docker containers and scales horizontally, with Redis caching and consistent API contracts. Used by 1,000+ people.
 
 **AI Assistant & RAG Tools**<br>
 NestJS · OpenAI / Claude · Python<br>
-Built AI-powered internal tools that answer questions and write summaries from the company's own data (RAG): the backend finds the relevant records and documents, then the model writes an answer based on them. Also built data extraction and agents that call internal APIs. Compared models on accuracy, speed and cost before choosing one.
+Built AI-powered internal tools that answer questions and write summaries from the company's own data (RAG): the backend finds the relevant records and documents, then the model writes an answer based on them. Also built data extraction and agents that call internal APIs. Compared models on accuracy, speed and cost before choosing one. Used by 500+ employees.
 
 **Process Automation**<br>
 Python · FastAPI · UiPath<br>
