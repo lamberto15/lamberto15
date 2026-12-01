@@ -38,7 +38,7 @@ I build scalable backends and AI-powered products. I let AI write the repetitive
 | **Mobile** | React Native, Flutter, Dart, Firebase |
 | **Data** | PostgreSQL, MongoDB, Redis |
 | **Cloud & DevOps** | AWS (EC2, S3, RDS, Lambda), Google Cloud, Docker and Docker Compose, Kubernetes, Nginx, CI/CD with GitHub Actions |
-| **Also** | WebRTC & FreeSWITCH (VoIP), blockchain, RPA (UiPath) |
+| **Also** | VoIP with WebRTC, VICIdial & Asterisk, blockchain, RPA (UiPath) |
 
 <div align="center">
 
@@ -103,8 +103,8 @@ Python · FastAPI · UiPath<br>
 Automated repetitive business processes with Python scripts, FastAPI services and UiPath bots. 10+ business processes automated.
 
 **Browser-Based VoIP Calling**<br>
-FreeSWITCH · WebRTC · NestJS · React<br>
-Built voice calling that runs in the browser, connected to an existing phone system, with real-time call handling. Used by 500+ agents.
+VICIdial · Asterisk · WebRTC · NestJS · React<br>
+Built voice calling that runs in the browser, connected to the company's VICIdial call center (built on Asterisk), with real-time call handling. Used by 500+ agents.
 
 **Employee Engagement & Rewards App**<br>
 Flutter · Firebase · NestJS · Private blockchain<br>
