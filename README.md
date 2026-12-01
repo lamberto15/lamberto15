@@ -100,15 +100,15 @@ Built AI-powered internal tools that answer questions and write summaries from t
 
 **Process Automation**<br>
 Python · FastAPI · UiPath<br>
-Automated repetitive business processes with Python scripts, FastAPI services and UiPath bots.
+Automated repetitive business processes with Python scripts, FastAPI services and UiPath bots. 10+ business processes automated.
 
 **Browser-Based VoIP Calling**<br>
 FreeSWITCH · WebRTC · NestJS · React<br>
-Built voice calling that runs in the browser, connected to an existing phone system, with real-time call handling.
+Built voice calling that runs in the browser, connected to an existing phone system, with real-time call handling. Used by 500+ agents.
 
 **Employee Engagement & Rewards App**<br>
 Flutter · Firebase · NestJS · Private blockchain<br>
-Built a mobile app with mini-games and a token-based reward system on a private blockchain network, to drive employee engagement.
+Built a mobile app with mini-games and a token-based reward system on a private blockchain network, to drive employee engagement. Used by 1,000+ employees.
 
 **[Portfolio Website](https://lamberto15.github.io)**<br>
 Next.js · TypeScript · Tailwind CSS · GitHub Actions<br>
