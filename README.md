@@ -19,11 +19,11 @@ I build scalable backends and AI-powered products. I let AI write the repetitive
 ## About
 
 - **5+ years** building production software, backend-first: API design, system architecture and performance.
-- **Microservice-ready backends** with NestJS: modular services, Docker containers, built to scale out horizontally.
-- **AI-powered products:** I build AI features into real apps: RAG (AI that answers from company data), AI agents, chat assistants, summarization and data extraction.
-- **AI-first development:** I use AI coding agents (Claude Code, Cursor, GitHub Copilot) every day to plan, write, test, review and document code, with me owning architecture and quality.
+- **Microservice-ready backends** with NestJS: modular services in Docker containers, built to scale out horizontally.
+- **AI-powered products:** AI features inside real apps, such as RAG (AI that answers from company data), AI agents, chat assistants, summarization and data extraction.
+- **AI-first development:** I use AI coding agents (Claude Code, Cursor, GitHub Copilot) every day to plan, write, test, review and document code. I own the architecture and the quality.
 - **Full-stack delivery:** web apps with Next.js and React, mobile apps with React Native and Flutter.
-- Based in the **Philippines 🇵🇭**, open to **remote or hybrid** backend, AI engineer and full-stack roles.
+- Based in the **Philippines 🇵🇭**, open to **remote or hybrid** backend, AI and full-stack engineering roles.
 
 ---
 
@@ -37,7 +37,7 @@ I build scalable backends and AI-powered products. I let AI write the repetitive
 | **Web** | Next.js, React, Tailwind CSS |
 | **Mobile** | React Native, Flutter, Dart, Firebase |
 | **Data** | PostgreSQL, MongoDB, Redis |
-| **Cloud & DevOps** | Docker, GitHub Actions, AWS, Google Cloud |
+| **Cloud & DevOps** | AWS, Google Cloud, Docker, CI/CD with GitHub Actions |
 | **Also** | WebRTC & FreeSWITCH (VoIP), blockchain, RPA (UiPath) |
 
 <div align="center">
@@ -66,7 +66,7 @@ I build scalable backends and AI-powered products. I let AI write the repetitive
 
 ## How I Build with AI
 
-AI now writes most of the repetitive code: boilerplate, CRUD endpoints, DTOs, tests, docs. That changes what being an engineer means. Less time typing code, more time **engineering**:
+AI now writes most of the repetitive code: boilerplate, CRUD endpoints, DTOs, tests, docs. That changes what being an engineer means: less time typing code, more time **engineering**.
 
 > **Coding is the easy part now. Engineering is the job.**
 
@@ -81,7 +81,7 @@ AI now writes most of the repetitive code: boilerplate, CRUD endpoints, DTOs, te
 **My workflow:**
 
 - **Plan:** use AI to explore designs, compare trade-offs and draft technical specs before writing code.
-- **Build:** pair with coding agents (Claude Code, Cursor, Copilot) to scaffold NestJS modules, APIs, React/Next.js screens and React Native / Flutter mobile screens.
+- **Build:** pair with coding agents (Claude Code, Cursor, Copilot) to scaffold NestJS modules, APIs, React and Next.js screens, and React Native and Flutter mobile screens.
 - **Test & review:** generate unit and integration tests, run AI code reviews and catch bugs earlier.
 - **Document & automate:** auto-generate docs, READMEs and commit/PR summaries; wire AI into CI with GitHub Actions.
 - **Stay in control:** every AI change goes through my review. I own the architecture, security and final quality.
@@ -92,15 +92,15 @@ AI now writes most of the repetitive code: boilerplate, CRUD endpoints, DTOs, te
 
 **Microservice-Ready Backend Platform**<br>
 NestJS · PostgreSQL · Redis · Docker<br>
-Designed a modular backend that can split cleanly into microservices. Containerized with Docker and built to scale horizontally, with Redis caching and consistent API contracts.
+Designed a modular backend that can split cleanly into microservices. It runs in Docker containers and scales horizontally, with Redis caching and consistent API contracts.
 
 **AI Assistant & RAG Tools**<br>
 NestJS · OpenAI / Claude · Python<br>
-Built AI-powered internal tools that answer questions and summarize using the company's own data (RAG): the backend retrieves the relevant records and documents, then the model generates grounded answers. Also built data extraction and agents that call internal APIs. Compared models on accuracy, speed and cost before choosing one.
+Built AI-powered internal tools that answer questions and write summaries from the company's own data (RAG): the backend finds the relevant records and documents, then the model writes an answer based on them. Also built data extraction and agents that call internal APIs. Compared models on accuracy, speed and cost before choosing one.
 
 **Process Automation**<br>
 Python · FastAPI · UiPath<br>
-Automated repetitive business processes with Python scripts, FastAPI services and RPA bots.
+Automated repetitive business processes with Python scripts, FastAPI services and UiPath bots.
 
 **Browser-Based VoIP Calling**<br>
 FreeSWITCH · WebRTC · NestJS · React<br>
@@ -108,11 +108,11 @@ Built voice calling that runs in the browser, connected to an existing phone sys
 
 **Employee Engagement & Rewards App**<br>
 Flutter · Firebase · NestJS · Private blockchain<br>
-Mobile app with mini-games and a token-based reward system on a private blockchain network to drive employee engagement.
+Built a mobile app with mini-games and a token-based reward system on a private blockchain network, to drive employee engagement.
 
 **[Portfolio Website](https://lamberto15.github.io)**<br>
-Next.js 15 · TypeScript · Tailwind CSS · GitHub Actions<br>
-Responsive portfolio with glass-style UI and automatic deployment on every push.
+Next.js · TypeScript · Tailwind CSS · GitHub Actions<br>
+One-page portfolio, exported as static HTML and deployed to GitHub Pages on every push.
 
 ---
 
@@ -135,6 +135,23 @@ Node.js and blockchain development in an Agile/Scrum team.
 
 ---
 
+## Open Source & Personal Projects
+
+Packages I publish on npm, tools I keep on GitHub and a personal app.
+
+| Project | What it does | npm downloads |
+|---|---|---|
+| **[turbosheet](https://www.npmjs.com/package/turbosheet)** | Fast, streaming-first XLSX and CSV library for TypeScript. Writes 100,000 rows of 20 columns in 1.2 s, where ExcelJS takes 6.6 to 7.6 s in the same benchmark. | ![turbosheet monthly downloads](https://img.shields.io/npm/dm/turbosheet?style=flat-square&label=) |
+| **[better-auth-adapter-prisma8](https://www.npmjs.com/package/better-auth-adapter-prisma8)** | Better Auth database adapter for Prisma 8. Works with PostgreSQL, SQLite, MySQL, MariaDB and MongoDB, and passes Better Auth's official adapter test suite. | ![better-auth-adapter-prisma8 monthly downloads](https://img.shields.io/npm/dm/better-auth-adapter-prisma8?style=flat-square&label=) |
+| **[turboword](https://www.npmjs.com/package/turboword)** | Lossless editing and merging of Word .docx files in pure TypeScript. | ![turboword monthly downloads](https://img.shields.io/npm/dm/turboword?style=flat-square&label=) |
+| **[turbomerge](https://www.npmjs.com/package/turbomerge)** | Mail merge for Word .docx files without Microsoft Word. | ![turbomerge monthly downloads](https://img.shields.io/npm/dm/turbomerge?style=flat-square&label=) |
+| **[exceljs-stream-utils](https://www.npmjs.com/package/exceljs-stream-utils)** | Streaming Excel read and write utilities on top of ExcelJS. | ![exceljs-stream-utils monthly downloads](https://img.shields.io/npm/dm/exceljs-stream-utils?style=flat-square&label=) |
+| **[nestjs-monorepo-template](https://github.com/lamberto15/nestjs-monorepo-template)** | NestJS REST backend template: accounts, two-factor, OAuth, roles, API keys, audit log, idempotency, outbox, webhooks and queues. | GitHub |
+| **[turboship](https://github.com/lamberto15/turboship)** | Claude skills for GitHub Actions CI/CD and npm releases that look up current versions when they run. | GitHub |
+| **[Duesly](https://duesly.lamby.dev)** | Bill-splitting app for groups: a Next.js web app, an iOS and Android app in React Native (Expo), and an MCP server so AI assistants can record expenses and check balances. | Personal project |
+
+---
+
 ## GitHub Stats
 
 <div align="center">
@@ -150,7 +167,7 @@ Node.js and blockchain development in an Agile/Scrum team.
 
 ### Let's work together
 
-Open to **backend, AI engineer and full-stack roles**, remote or hybrid.
+Open to **backend, AI and full-stack engineering roles**, remote or hybrid.
 The fastest way to reach me is email.
 
 [![Email](https://img.shields.io/badge/lambertotamayo15@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lambertotamayo15@gmail.com)
